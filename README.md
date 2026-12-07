@@ -36,22 +36,22 @@ Total: **541** lines of code across **9** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,512 · **Forks**: 1,975 · **Open issues**: 5,067 · **Contributors**: 248
+- **Stars**: 11,515 · **Forks**: 1,975 · **Open issues**: 5,072 · **Contributors**: 248
 
 ## Totals (cumulative)
 
-- **Releases**: 599 · **Merged PRs**: 57 · **Open PRs**: 46 · **Closed issues**: 2913 · **Open issues**: 2154 · **Commits**: 371
+- **Releases**: 599 · **Merged PRs**: 57 · **Open PRs**: 46 · **Closed issues**: 2919 · **Open issues**: 2153 · **Commits**: 371
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 67 | 4 | 3 | 33 | 256 | 28 |
-| last60d | 2026-10-07 | 100 | 6 | 8 | 138 | 430 | 41 |
-| 90d | 2026-09-07 | 100 | 11 | 13 | 273 | 595 | 55 |
-| last180d | 2026-06-09 | 100 | 14 | 31 | 741 | 1073 | 81 |
-| 360d | 2025-12-11 | 100 | 45 | 46 | 2408 | 2058 | 254 |
-| last720d | 2024-12-16 | 100 | 53 | 46 | 2913 | 2154 | 371 |
+| 30d | 2026-11-07 | 65 | 4 | 3 | 36 | 253 | 23 |
+| last60d | 2026-10-08 | 100 | 6 | 8 | 134 | 424 | 36 |
+| 90d | 2026-09-08 | 100 | 10 | 12 | 272 | 591 | 49 |
+| last180d | 2026-06-10 | 100 | 14 | 30 | 736 | 1064 | 79 |
+| 360d | 2025-12-12 | 100 | 41 | 46 | 2409 | 2057 | 220 |
+| last720d | 2024-12-17 | 100 | 53 | 46 | 2919 | 2153 | 371 |
 
 ## Release assets
 
@@ -78,6 +78,10 @@ Total: **541** lines of code across **9** files in the top 5 languages.
 | [github-copilot-1.0.121.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.121/github-copilot-1.0.121.tgz) | 6.4 KiB | `native/unknown` |
 | [SHA256SUMS.txt](https://github.com/github/copilot-cli/releases/download/v1.0.121/SHA256SUMS.txt) | 1.7 KiB | `other` |
 
+## Distribution status
+
+Reported by **9** distros on [repology.org](https://repology.org/project/copilot-cli). **4** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
+
 ## Improve this data
 
 Install metadata for copilot-cli lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `copilot-cli` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -87,4 +91,4 @@ Install metadata for copilot-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T06:16:53Z._
+_Snapshot: `data/card/261207.yml` · 2026-12-07T06:45:40Z._

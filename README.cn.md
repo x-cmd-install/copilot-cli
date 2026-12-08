@@ -21,7 +21,7 @@ x install copilot-cli
 | Python | 295 | 1 | 51 | 1 |
 | Sh | 196 | 27 | 22 | 2 |
 | Dockerfile | 50 | 13 | 7 | 2 |
-| Markdown | 0 | 6,122 | 570 | 4 |
+| Markdown | 0 | 6,174 | 572 | 4 |
 
 ## 源代码
 
@@ -30,53 +30,53 @@ x install copilot-cli
 
 ## 发布
 
-- **最新版本**: `v1.0.122-1` (2026-12-04)
-- **最近提交**: 2026-12-04
+- **最新版本**: `v1.0.123-2` (2026-12-07)
+- **最近提交**: 2026-12-07
 - **Release 含资产**: 20 个
 
 ## 流行度
 
-- **Star**: 11,515 · **Fork**: 1,975 · **开放 issue**: 5,072 · **贡献者**: 248
+- **Star**: 11,524 · **Fork**: 1,976 · **开放 issue**: 5,088 · **贡献者**: 248
 
 ## 累计统计
 
-- **发布数**: 599 · **已合并 PR**: 57 · **开放 PR**: 46 · **已关闭 issue**: 2919 · **开放 issue**: 2153 · **提交数**: 371
+- **发布数**: 603 · **已合并 PR**: 57 · **开放 PR**: 46 · **已关闭 issue**: 2925 · **开放 issue**: 2163 · **提交数**: 372
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 65 | 4 | 3 | 36 | 253 | 23 |
-| last60d | 2026-10-08 | 100 | 6 | 8 | 134 | 424 | 36 |
-| 90d | 2026-09-08 | 100 | 10 | 12 | 272 | 591 | 49 |
-| last180d | 2026-06-10 | 100 | 14 | 30 | 736 | 1064 | 79 |
-| 360d | 2025-12-12 | 100 | 41 | 46 | 2409 | 2057 | 220 |
-| last720d | 2024-12-17 | 100 | 53 | 46 | 2919 | 2153 | 371 |
+| 30d | 2026-11-08 | 67 | 4 | 3 | 40 | 261 | 24 |
+| last60d | 2026-10-09 | 100 | 6 | 6 | 135 | 429 | 37 |
+| 90d | 2026-09-09 | 100 | 9 | 12 | 267 | 591 | 50 |
+| last180d | 2026-06-11 | 100 | 14 | 29 | 733 | 1068 | 80 |
+| 360d | 2025-12-13 | 100 | 40 | 46 | 2413 | 2066 | 221 |
+| last720d | 2024-12-18 | 100 | 53 | 46 | 2925 | 2163 | 372 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [copilot-arm64.msi](https://github.com/github/copilot-cli/releases/download/v1.0.121/copilot-arm64.msi) | 139.6 MiB | `other` |
-| [copilot-darwin-arm64.tar.gz](https://github.com/github/copilot-cli/releases/download/v1.0.121/copilot-darwin-arm64.tar.gz) | 153.5 MiB | `native/darwin/arm64` |
-| [copilot-darwin-x64.tar.gz](https://github.com/github/copilot-cli/releases/download/v1.0.121/copilot-darwin-x64.tar.gz) | 161.2 MiB | `native/darwin/x64` |
-| [copilot-linux-arm64.tar.gz](https://github.com/github/copilot-cli/releases/download/v1.0.121/copilot-linux-arm64.tar.gz) | 161.6 MiB | `native/linux/arm64` |
-| [copilot-linux-x64.tar.gz](https://github.com/github/copilot-cli/releases/download/v1.0.121/copilot-linux-x64.tar.gz) | 167.3 MiB | `native/unknown` |
-| [copilot-linuxmusl-arm64.tar.gz](https://github.com/github/copilot-cli/releases/download/v1.0.121/copilot-linuxmusl-arm64.tar.gz) | 155.8 MiB | `native/linux/arm64/musl` |
-| [copilot-linuxmusl-x64.tar.gz](https://github.com/github/copilot-cli/releases/download/v1.0.121/copilot-linuxmusl-x64.tar.gz) | 169.8 MiB | `native/unknown` |
-| [copilot-win32-arm64.zip](https://github.com/github/copilot-cli/releases/download/v1.0.121/copilot-win32-arm64.zip) | 145.0 MiB | `native/win/arm64` |
-| [copilot-win32-x64.zip](https://github.com/github/copilot-cli/releases/download/v1.0.121/copilot-win32-x64.zip) | 142.6 MiB | `native/win/x64` |
-| [copilot-x64.msi](https://github.com/github/copilot-cli/releases/download/v1.0.121/copilot-x64.msi) | 136.7 MiB | `other` |
-| [github-copilot-1.0.121-darwin-arm64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.121/github-copilot-1.0.121-darwin-arm64.tgz) | 119.9 MiB | `native/darwin/arm64` |
-| [github-copilot-1.0.121-darwin-x64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.121/github-copilot-1.0.121-darwin-x64.tgz) | 124.9 MiB | `native/darwin/x64` |
-| [github-copilot-1.0.121-linux-arm64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.121/github-copilot-1.0.121-linux-arm64.tgz) | 124.2 MiB | `native/linux/arm64` |
-| [github-copilot-1.0.121-linux-x64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.121/github-copilot-1.0.121-linux-x64.tgz) | 129.5 MiB | `native/unknown` |
-| [github-copilot-1.0.121-linuxmusl-arm64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.121/github-copilot-1.0.121-linuxmusl-arm64.tgz) | 116.0 MiB | `native/linux/arm64/musl` |
-| [github-copilot-1.0.121-linuxmusl-x64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.121/github-copilot-1.0.121-linuxmusl-x64.tgz) | 129.5 MiB | `native/unknown` |
-| [github-copilot-1.0.121-win32-arm64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.121/github-copilot-1.0.121-win32-arm64.tgz) | 115.5 MiB | `native/win/arm64` |
-| [github-copilot-1.0.121-win32-x64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.121/github-copilot-1.0.121-win32-x64.tgz) | 109.3 MiB | `native/win/x64` |
-| [github-copilot-1.0.121.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.121/github-copilot-1.0.121.tgz) | 6.4 KiB | `native/unknown` |
-| [SHA256SUMS.txt](https://github.com/github/copilot-cli/releases/download/v1.0.121/SHA256SUMS.txt) | 1.7 KiB | `other` |
+| [copilot-arm64.msi](https://github.com/github/copilot-cli/releases/download/v1.0.122/copilot-arm64.msi) | 139.7 MiB | `other` |
+| [copilot-darwin-arm64.tar.gz](https://github.com/github/copilot-cli/releases/download/v1.0.122/copilot-darwin-arm64.tar.gz) | 153.6 MiB | `native/darwin/arm64` |
+| [copilot-darwin-x64.tar.gz](https://github.com/github/copilot-cli/releases/download/v1.0.122/copilot-darwin-x64.tar.gz) | 161.3 MiB | `native/darwin/x64` |
+| [copilot-linux-arm64.tar.gz](https://github.com/github/copilot-cli/releases/download/v1.0.122/copilot-linux-arm64.tar.gz) | 161.7 MiB | `native/linux/arm64` |
+| [copilot-linux-x64.tar.gz](https://github.com/github/copilot-cli/releases/download/v1.0.122/copilot-linux-x64.tar.gz) | 167.4 MiB | `native/unknown` |
+| [copilot-linuxmusl-arm64.tar.gz](https://github.com/github/copilot-cli/releases/download/v1.0.122/copilot-linuxmusl-arm64.tar.gz) | 155.9 MiB | `native/linux/arm64/musl` |
+| [copilot-linuxmusl-x64.tar.gz](https://github.com/github/copilot-cli/releases/download/v1.0.122/copilot-linuxmusl-x64.tar.gz) | 169.9 MiB | `native/unknown` |
+| [copilot-win32-arm64.zip](https://github.com/github/copilot-cli/releases/download/v1.0.122/copilot-win32-arm64.zip) | 145.1 MiB | `native/win/arm64` |
+| [copilot-win32-x64.zip](https://github.com/github/copilot-cli/releases/download/v1.0.122/copilot-win32-x64.zip) | 142.8 MiB | `native/win/x64` |
+| [copilot-x64.msi](https://github.com/github/copilot-cli/releases/download/v1.0.122/copilot-x64.msi) | 136.8 MiB | `other` |
+| [github-copilot-1.0.122-darwin-arm64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.122/github-copilot-1.0.122-darwin-arm64.tgz) | 120.0 MiB | `native/darwin/arm64` |
+| [github-copilot-1.0.122-darwin-x64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.122/github-copilot-1.0.122-darwin-x64.tgz) | 125.1 MiB | `native/darwin/x64` |
+| [github-copilot-1.0.122-linux-arm64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.122/github-copilot-1.0.122-linux-arm64.tgz) | 124.3 MiB | `native/linux/arm64` |
+| [github-copilot-1.0.122-linux-x64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.122/github-copilot-1.0.122-linux-x64.tgz) | 129.6 MiB | `native/unknown` |
+| [github-copilot-1.0.122-linuxmusl-arm64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.122/github-copilot-1.0.122-linuxmusl-arm64.tgz) | 116.1 MiB | `native/linux/arm64/musl` |
+| [github-copilot-1.0.122-linuxmusl-x64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.122/github-copilot-1.0.122-linuxmusl-x64.tgz) | 129.6 MiB | `native/unknown` |
+| [github-copilot-1.0.122-win32-arm64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.122/github-copilot-1.0.122-win32-arm64.tgz) | 115.7 MiB | `native/win/arm64` |
+| [github-copilot-1.0.122-win32-x64.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.122/github-copilot-1.0.122-win32-x64.tgz) | 109.4 MiB | `native/win/x64` |
+| [github-copilot-1.0.122.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.122/github-copilot-1.0.122.tgz) | 6.4 KiB | `native/unknown` |
+| [SHA256SUMS.txt](https://github.com/github/copilot-cli/releases/download/v1.0.122/SHA256SUMS.txt) | 1.7 KiB | `other` |
 
 ## 发行版状态
 
@@ -91,4 +91,4 @@ copilot-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261207.yml` · 2026-12-07T06:45:40Z._
+_数据快照: `data/card/261208.yml` · 2026-12-08T10:11:11Z._

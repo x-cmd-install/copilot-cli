@@ -30,28 +30,28 @@ Total: **541** lines of code across **9** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v1.0.126-3` (2026-12-11)
+- **Latest**: `v1.0.126-4` (2026-12-11)
 - **Last commit**: 2026-12-11
 - **Assets in release**: 20
 
 ## Popularity
 
-- **Stars**: 11,563 · **Forks**: 1,978 · **Open issues**: 5,130 · **Contributors**: 250
+- **Stars**: 11,571 · **Forks**: 1,978 · **Open issues**: 5,136 · **Contributors**: 250
 
 ## Totals (cumulative)
 
-- **Releases**: 620 · **Merged PRs**: 57 · **Open PRs**: 47 · **Closed issues**: 2954 · **Open issues**: 2176 · **Commits**: 375
+- **Releases**: 621 · **Merged PRs**: 57 · **Open PRs**: 47 · **Closed issues**: 2959 · **Open issues**: 2177 · **Commits**: 375
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 75 | 2 | 4 | 45 | 239 | 21 |
-| last60d | 2026-10-14 | 100 | 6 | 7 | 143 | 429 | 37 |
-| 90d | 2026-09-14 | 100 | 6 | 13 | 270 | 587 | 51 |
-| last180d | 2026-06-16 | 100 | 14 | 29 | 738 | 1055 | 82 |
-| 360d | 2025-12-18 | 100 | 37 | 47 | 2430 | 2076 | 221 |
-| last720d | 2024-12-23 | 100 | 53 | 47 | 2954 | 2176 | 375 |
+| 30d | 2026-11-14 | 72 | 2 | 4 | 48 | 236 | 21 |
+| last60d | 2026-10-15 | 100 | 6 | 7 | 145 | 417 | 37 |
+| 90d | 2026-09-15 | 100 | 6 | 13 | 263 | 580 | 51 |
+| last180d | 2026-06-17 | 100 | 14 | 29 | 736 | 1052 | 82 |
+| 360d | 2025-12-19 | 100 | 37 | 47 | 2430 | 2076 | 221 |
+| last720d | 2024-12-24 | 100 | 53 | 47 | 2959 | 2177 | 375 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for copilot-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T12:04:52Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T12:55:29Z._

@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 149639168,
       "digest": "sha256:9c9ca427886e0a305dab86fae2def75fd774c3f2fd2772e6c33e891db122ee57",
-      "download_count": 435,
+      "download_count": 1211,
       "created_at": "2026-12-15T12:55:27Z",
       "updated_at": "2026-12-15T12:55:43Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-arm64.msi"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 164127552,
       "digest": "sha256:5d01215b726bb229f5ae2963837024a2a965b05adb100d139d9ff762b22627e1",
-      "download_count": 23047,
+      "download_count": 47814,
       "created_at": "2026-12-15T12:55:11Z",
       "updated_at": "2026-12-15T12:55:26Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-darwin-arm64.tar.gz"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 172189639,
       "digest": "sha256:30b9bede5c914aebee37e7c2ca213dc85026b60234fab60be1ff63341c5b058b",
-      "download_count": 476,
+      "download_count": 1106,
       "created_at": "2026-12-15T12:55:10Z",
       "updated_at": "2026-12-15T12:55:27Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-darwin-x64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 172872069,
       "digest": "sha256:ea3888daf6943926314b7ea8f95bfd7eea0a71b2d584390d75c5673ce328936a",
-      "download_count": 924,
+      "download_count": 2701,
       "created_at": "2026-12-15T12:55:11Z",
       "updated_at": "2026-12-15T12:55:25Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-linux-arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 178952734,
       "digest": "sha256:45b89ba5c4ccb245998b6fd389598772dbf2bb74438de1100602bac64dd1b797",
-      "download_count": 50913,
+      "download_count": 128945,
       "created_at": "2026-12-15T12:55:25Z",
       "updated_at": "2026-12-15T12:55:39Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-linux-x64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 166864045,
       "digest": "sha256:0baf01405e630a2fc07c924696c09d6ef18d5a28a621473f50471b7ec93829ed",
-      "download_count": 13,
+      "download_count": 20,
       "created_at": "2026-12-15T12:55:26Z",
       "updated_at": "2026-12-15T12:55:40Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-linuxmusl-arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 181629192,
       "digest": "sha256:84362cfe159e503e0fc7c74d5ceacc7d2df00aae058597ef011d9a85b4e41ef7",
-      "download_count": 59,
+      "download_count": 238,
       "created_at": "2026-12-15T12:55:26Z",
       "updated_at": "2026-12-15T12:55:43Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-linuxmusl-x64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 155332741,
       "digest": "sha256:4adf62256a93eb8e483d4a3398c6b198ef949092040c90467b73834267a25f15",
-      "download_count": 1174,
+      "download_count": 2731,
       "created_at": "2026-12-15T12:55:10Z",
       "updated_at": "2026-12-15T12:55:26Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-win32-arm64.zip"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 152321131,
       "digest": "sha256:f69c2f743bb9ae99e8b7b6fc6af4d756c0067c96160119264fe4b037598e9355",
-      "download_count": 38879,
+      "download_count": 85285,
       "created_at": "2026-12-15T12:55:11Z",
       "updated_at": "2026-12-15T12:55:25Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-win32-x64.zip"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 146104320,
       "digest": "sha256:7e0b96a729ca8e72a97928bedfc03edfe1b795d9658108ceeab3a2eecf2a1a57",
-      "download_count": 19259,
+      "download_count": 61165,
       "created_at": "2026-12-15T12:55:27Z",
       "updated_at": "2026-12-15T12:55:40Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/copilot-x64.msi"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 128879219,
       "digest": "sha256:9f18dac370377907f62f196708112122d33f096a587ff2bb20bf39ed1c806730",
-      "download_count": 35431,
+      "download_count": 73624,
       "created_at": "2026-12-15T12:55:41Z",
       "updated_at": "2026-12-15T12:55:52Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/github-copilot-1.0.127-darwin-arm64.tgz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 134099452,
       "digest": "sha256:5248cc30e4ef78b7e9f95a582bc8d2c2b2c90d441c60d0320e642dea4c164391",
-      "download_count": 600,
+      "download_count": 1318,
       "created_at": "2026-12-15T12:55:41Z",
       "updated_at": "2026-12-15T12:55:51Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/github-copilot-1.0.127-darwin-x64.tgz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 133632479,
       "digest": "sha256:3d4067be67740fe44a1771617972aac41b30827eaf763915e71a843ba623dae3",
-      "download_count": 3189,
+      "download_count": 6691,
       "created_at": "2026-12-15T12:55:41Z",
       "updated_at": "2026-12-15T12:55:53Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/github-copilot-1.0.127-linux-arm64.tgz"
@@ -535,7 +535,7 @@
       "state": "uploaded",
       "size": 139208139,
       "digest": "sha256:decff8bb199b1415c8df7ff8f32712cf9b660615092144f1679e20b1df6782b2",
-      "download_count": 55019,
+      "download_count": 132403,
       "created_at": "2026-12-15T12:55:43Z",
       "updated_at": "2026-12-15T12:55:54Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/github-copilot-1.0.127-linux-x64.tgz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 124995440,
       "digest": "sha256:a247eba498c7c38b9266fd588cb13e337ce48f078a1b6a63096508f76643ba15",
-      "download_count": 10,
+      "download_count": 25,
       "created_at": "2026-12-15T12:55:43Z",
       "updated_at": "2026-12-15T12:55:53Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/github-copilot-1.0.127-linuxmusl-arm64.tgz"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 139266377,
       "digest": "sha256:01b05365ab6be7cd6e0122e5b5cde0a926d2b7f087f16bc52c56bafdda52facc",
-      "download_count": 58,
+      "download_count": 282,
       "created_at": "2026-12-15T12:55:52Z",
       "updated_at": "2026-12-15T12:56:03Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/github-copilot-1.0.127-linuxmusl-x64.tgz"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 124407904,
       "digest": "sha256:7495ba2cef519e6e6d2b67fee0b5c07dc75ec57e492e8626bd3a3a12f313e4a1",
-      "download_count": 1288,
+      "download_count": 2894,
       "created_at": "2026-12-15T12:55:52Z",
       "updated_at": "2026-12-15T12:56:04Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/github-copilot-1.0.127-win32-arm64.tgz"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 117278412,
       "digest": "sha256:585edcf56bd2736e8f3e87ca8f3d01158999a111fb8bf24e549662ccb5ed3643",
-      "download_count": 62770,
+      "download_count": 136518,
       "created_at": "2026-12-15T12:55:53Z",
       "updated_at": "2026-12-15T12:56:03Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/github-copilot-1.0.127-win32-x64.tgz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 6531,
       "digest": "sha256:5199e0af1c6b2a3cadebb024bad17a863d0560ede33035b46ab8f0f040f0d342",
-      "download_count": 5264,
+      "download_count": 20397,
       "created_at": "2026-12-15T12:55:40Z",
       "updated_at": "2026-12-15T12:55:41Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/github-copilot-1.0.127.tgz"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 1748,
       "digest": "sha256:625d8cc05b0b0f7b9bd516bd1c73be4de2e4e0fc5f22bd69197d8a58a47ad334",
-      "download_count": 19966,
+      "download_count": 67080,
       "created_at": "2026-12-15T12:55:40Z",
       "updated_at": "2026-12-15T12:55:40Z",
       "browser_download_url": "https://github.com/github/copilot-cli/releases/download/v1.0.127/SHA256SUMS.txt"

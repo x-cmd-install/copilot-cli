@@ -30,28 +30,28 @@ x install copilot-cli
 
 ## 发布
 
-- **最新版本**: `v1.0.130-3` (2026-12-18)
+- **最新版本**: `v1.0.130-6` (2026-12-18)
 - **最近提交**: 2026-12-18
 - **Release 含资产**: 20 个
 
 ## 流行度
 
-- **Star**: 11,602 · **Fork**: 1,985 · **开放 issue**: 5,201 · **贡献者**: 250
+- **Star**: 11,604 · **Fork**: 1,985 · **开放 issue**: 5,207 · **贡献者**: 251
 
 ## 累计统计
 
-- **发布数**: 641 · **已合并 PR**: 57 · **开放 PR**: 48 · **已关闭 issue**: 2998 · **开放 issue**: 2203 · **提交数**: 379
+- **发布数**: 644 · **已合并 PR**: 57 · **开放 PR**: 48 · **已关闭 issue**: 3000 · **开放 issue**: 2207 · **提交数**: 379
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 80 | 2 | 4 | 50 | 216 | 14 |
-| last60d | 2026-10-23 | 100 | 6 | 8 | 122 | 425 | 38 |
-| 90d | 2026-09-23 | 100 | 6 | 13 | 253 | 568 | 53 |
-| last180d | 2026-06-25 | 100 | 14 | 26 | 714 | 1053 | 84 |
-| 360d | 2025-12-27 | 100 | 37 | 48 | 2454 | 2102 | 224 |
-| last720d | 2025-01-01 | 100 | 53 | 48 | 2998 | 2203 | 379 |
+| 30d | 2026-11-23 | 82 | 1 | 4 | 47 | 219 | 14 |
+| last60d | 2026-10-24 | 100 | 6 | 8 | 122 | 431 | 38 |
+| 90d | 2026-09-24 | 100 | 6 | 13 | 249 | 573 | 53 |
+| last180d | 2026-06-26 | 100 | 14 | 26 | 710 | 1048 | 84 |
+| 360d | 2025-12-28 | 100 | 37 | 48 | 2454 | 2105 | 224 |
+| last720d | 2025-01-02 | 100 | 53 | 48 | 3000 | 2207 | 379 |
 
 ## Release 资产
 
@@ -78,10 +78,6 @@ x install copilot-cli
 | [github-copilot-1.0.129.tgz](https://github.com/github/copilot-cli/releases/download/v1.0.129/github-copilot-1.0.129.tgz) | 6.4 KiB | `native/unknown` |
 | [SHA256SUMS.txt](https://github.com/github/copilot-cli/releases/download/v1.0.129/SHA256SUMS.txt) | 1.7 KiB | `other` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/copilot-cli) 上共有 **9** 个发行版报告此项目。**4** 个 ✅ 已是最新上游版本，**5** 个 ⚠️ 使用旧版本。
-
 ## 改进这些数据
 
 copilot-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `copilot-cli` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -91,4 +87,4 @@ copilot-cli 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261222.yml` · 2026-12-22T05:51:06Z._
+_数据快照: `data/card/261223.yml` · 2026-12-23T05:05:45Z._

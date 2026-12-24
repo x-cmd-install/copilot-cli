@@ -36,22 +36,22 @@ Total: **541** lines of code across **9** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 11,604 · **Forks**: 1,985 · **Open issues**: 5,207 · **Contributors**: 251
+- **Stars**: 11,606 · **Forks**: 1,985 · **Open issues**: 5,215 · **Contributors**: 251
 
 ## Totals (cumulative)
 
-- **Releases**: 644 · **Merged PRs**: 57 · **Open PRs**: 48 · **Closed issues**: 3000 · **Open issues**: 2207 · **Commits**: 379
+- **Releases**: 644 · **Merged PRs**: 57 · **Open PRs**: 48 · **Closed issues**: 3002 · **Open issues**: 2213 · **Commits**: 379
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 82 | 1 | 4 | 47 | 219 | 14 |
-| last60d | 2026-10-24 | 100 | 6 | 8 | 122 | 431 | 38 |
-| 90d | 2026-09-24 | 100 | 6 | 13 | 249 | 573 | 53 |
-| last180d | 2026-06-26 | 100 | 14 | 26 | 710 | 1048 | 84 |
-| 360d | 2025-12-28 | 100 | 37 | 48 | 2454 | 2105 | 224 |
-| last720d | 2025-01-02 | 100 | 53 | 48 | 3000 | 2207 | 379 |
+| 30d | 2026-11-24 | 81 | 1 | 4 | 48 | 217 | 14 |
+| last60d | 2026-10-25 | 100 | 6 | 8 | 122 | 434 | 38 |
+| 90d | 2026-09-25 | 100 | 6 | 13 | 248 | 577 | 53 |
+| last180d | 2026-06-27 | 100 | 14 | 26 | 709 | 1049 | 84 |
+| 360d | 2025-12-29 | 100 | 37 | 48 | 2453 | 2111 | 224 |
+| last720d | 2025-01-03 | 100 | 53 | 48 | 3002 | 2213 | 379 |
 
 ## Release assets
 
@@ -87,4 +87,4 @@ Install metadata for copilot-cli lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:05:45Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:13:28Z._
